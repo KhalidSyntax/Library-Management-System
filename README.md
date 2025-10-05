@@ -108,6 +108,3 @@ Handles user interface and program flow:
 
 **Khaled Amri**  
 Created as a learning project to practice C# and console application development.
-```
-
----
