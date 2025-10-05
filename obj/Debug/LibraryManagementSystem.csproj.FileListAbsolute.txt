@@ -1,0 +1,8 @@
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe.config
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.pdb
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.AssemblyReference.cache
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.pdb
+D:\Programming Advices\Path-2\16 - OOP As It Should Be In C#\Projects\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe.config
